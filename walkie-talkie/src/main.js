@@ -10,7 +10,7 @@ const dot = $('dot');
 const peersEl = $('peers');
 const audioEl = $('audio');
 
-serverInput.value = localStorage.getItem('wt-server') || '';
+serverInput.value = localStorage.getItem('wt-server') || 'wss://walkie-talkie-signal.aghilechresh83.workers.dev/signal';
 nameInput.value = localStorage.getItem('wt-name') || '';
 roomInput.value = localStorage.getItem('wt-room') || 'کانال ۱';
 
